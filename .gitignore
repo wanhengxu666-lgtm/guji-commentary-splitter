@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+input_texts/
+output/
+state/
+*.jsonl
+*.xlsx
+.env

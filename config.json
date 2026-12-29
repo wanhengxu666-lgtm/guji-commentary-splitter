@@ -1,0 +1,25 @@
+{
+  "t2s_enabled": true,
+  "bracket_mask_enabled": true,
+  "bracket_pairs": [
+    ["（", "）"],
+    ["〔", "〕"],
+    ["【", "】"]
+  ],
+  "max_bracket_len": 1500,
+  "long_text_threshold": 3000,
+  "ngram_size": 10,
+  "ngram_fallback_size": 8,
+  "ngram_step": 5,
+  "ngram_max_b_hits": 3,
+  "min_anchor_len": 3,
+  "variant_max_len": 6,
+  "variant_max_len_diff": 3,
+  "anchor_sentence_max_len": 80,
+  "llm": {
+    "model": "gemini-helium",
+    "batch_size": 10,
+    "max_retries": 3,
+    "default_max_items": 0
+  }
+}
